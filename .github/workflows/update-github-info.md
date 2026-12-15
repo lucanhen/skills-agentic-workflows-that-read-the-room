@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -34,9 +35,10 @@ safe-outputs:
 # Update Mona's GitHub Info website
 
 1. Read `notes/mona-notes.md` and `site/content/github-info.md`.
-2. Web fetch the GitHub Blog at https://github.blog/latest/ and the GitHub
-   Changelog at https://github.blog/changelog/. Review the recent items on
-   both pages for practical updates that fit Mona's editorial angle.
+2. Web fetch the GitHub Blog at https://github.blog/latest/, the GitHub
+   Changelog at https://github.blog/changelog/, and Awesome Copilot workflows
+   at https://awesome-copilot.github.com/workflows/. Review the recent items
+   on these sources for practical updates that fit Mona's editorial angle.
 3. Check open pull requests for an existing proposal covering the same updates.
    Do not duplicate an existing proposal.
 4. Update only `site/content/github-info.md` with concise, useful changes.
