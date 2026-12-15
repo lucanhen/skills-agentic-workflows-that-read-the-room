@@ -355,7 +355,7 @@ const highlights = [
           target={latestRelease.href.startsWith('#') ? undefined : '_blank'}
           rel={latestRelease.href.startsWith('#') ? undefined : 'noreferrer'}
         >
-          Open changelog item
+          {latestRelease.href.startsWith('#') ? 'View recent updates' : 'Open changelog item'}
         </a>
       </div>
       <div class="release-spotlight__media">
